@@ -1,0 +1,67 @@
+.adds {
+    border:2px solid rgba(255, 166, 0, 0);
+    background: greenyellow;
+    border-radius: 10px;
+    color:rgb(7, 7, 7);
+}
+
+.adds:hover {
+    border:2px solid orange;
+    background: rgb(217, 255, 161);
+    border-radius: 10px;
+    color:rgb(7, 7, 7);
+    cursor: pointer;
+}
+
+.minuss {
+    border:2px solid rgba(255, 166, 0, 0);
+    background: rgb(255, 43, 43);
+    border-radius: 10px;
+    color:azure;
+}
+
+.minuss:hover {
+    border:2px solid orange;
+    background: rgb(255, 116, 116);
+    border-radius: 10px;
+    color:azure;
+    cursor: pointer;
+}
+
+.numm {
+    position: relative;
+    left: 87px;
+    text-shadow: 1px 1px 1px black;
+}
+
+.resets {
+    border:2px solid rgba(255, 166, 0, 0);
+    background: rgb(219, 0, 0);
+    border-radius: 10px;
+    color:rgb(7, 7, 7);
+}
+
+.resets:hover {
+    border:2px solid orange;
+    background: rgb(255, 35, 35);
+    border-radius: 10px;
+    color:rgb(7, 7, 7);
+    cursor: pointer;
+}
+
+.txz {
+    border:2px solid rgba(255, 166, 0, 0);
+    color: black;
+    background: rgb(255, 170, 22);
+    cursor: pointer;
+    border-radius: 10px;
+    
+}
+
+.txz:hover {
+    border:2px solid rgb(255, 166, 0);
+    color: black;
+    background: rgb(255, 210, 133);
+    cursor: pointer;
+    border-radius: 10px;  
+}
