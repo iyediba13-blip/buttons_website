@@ -2,6 +2,13 @@ body {
     background-color: rgb(208, 232, 255);
 }
 
+.buttons {
+    background-color: rgb(29, 29, 29);
+    width: 180px;
+    height: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
 
 .adds {
     border:2px solid rgba(255, 166, 0, 0);
