@@ -42,7 +42,6 @@ body {
 
 .numm {
     position: relative;
-    left: 87px;
     text-shadow: 1px 1px 1px black;
 }
 
@@ -76,4 +75,12 @@ body {
     background: rgb(255, 210, 133);
     cursor: pointer;
     border-radius: 10px;  
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
 }
